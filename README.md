@@ -2,17 +2,16 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=340&color=0:050816,20:111827,40:1E1B4B,60:312E81,80:7C3AED,100:00C2FF&text=Muhammad%20Khaliq&fontColor=ffffff&fontSize=72&fontAlignY=35&desc=Senior%20Full%20Stack%20Developer%20%7C%20AI%20Engineer%20%7C%20Team%20Lead&descAlignY=58&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=340&color=0:050816,20:0D1F2D,40:0A3D2E,60:0E6655,80:00C2A0,100:00FFD2&text=Muhammad%20Khaliq&fontColor=ffffff&fontSize=72&fontAlignY=35&desc=Senior%20Full%20Stack%20Engineer%20%7C%20AI%20Engineer&descAlignY=58&animation=fadeIn"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&pause=1000&color=A855F7&center=true&vCenter=true&width=1200&lines=Hi+👋,+I'm+Muhammad+Khaliq;Senior+Full+Stack+Developer+%26+Team+Lead;Python+Developer+%7C+AI+Engineer;MERN+%2B+MEAN+%2B+LAMP+Specialist;LLM+%2B+RAG+%2B+Chatbot+Developer;AWS+%2B+Docker+%2B+Kubernetes;Building+Scalable+AI+Powered+Systems" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&pause=1000&color=00FFD2&center=true&vCenter=true&width=1200&lines=Hi+👋,+I'm+Muhammad+Khaliq;Senior+Full+Stack+Engineer;Python+Developer+%7C+AI+Engineer;MERN+%2B+MEAN+%2B+LAMP+Specialist;LLM+%2B+RAG+%2B+Chatbot+Developer;AWS+%2B+Docker+%2B+Kubernetes;Building+Scalable+AI+Powered+Systems" />
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Senior%20Full%20Stack%20Developer-111827?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/AI%20Engineer-111827?style=for-the-badge&logo=openai&logoColor=00C2FF"/>
-<img src="https://img.shields.io/badge/Team%20Lead-111827?style=for-the-badge&logo=teamspeak&logoColor=A855F7"/>
+<img src="https://img.shields.io/badge/Senior%20Full%20Stack%20Engineer-0A3D2E?style=for-the-badge&logo=github&logoColor=00FFD2"/>
+<img src="https://img.shields.io/badge/AI%20Engineer-0A3D2E?style=for-the-badge&logo=openai&logoColor=00FFD2"/>
 
 <br/><br/>
 
@@ -29,23 +28,23 @@
 <div align="center">
 
 <a href="http://khaliq.site/" target="_blank">
-<img src="https://img.shields.io/badge/🌐%20Portfolio-0F172A?style=for-the-badge&logo=google-chrome&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/🌐%20Portfolio-0D1F2D?style=for-the-badge&logo=google-chrome&logoColor=00FFD2"/>
 </a>
 
 <a href="https://github.com/MuhammadKhaliq12" target="_blank">
-<img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=ffffff"/>
+<img src="https://img.shields.io/badge/GitHub-0D1F2D?style=for-the-badge&logo=github&logoColor=ffffff"/>
 </a>
 
 <a href="https://www.linkedin.com/in/khaliq-senior-developer/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
+<img src="https://img.shields.io/badge/LinkedIn-0D1F2D?style=for-the-badge&logo=linkedin&logoColor=00C2A0"/>
 </a>
 
 <a href="mailto:khaliqdev304@gmail.com" target="_blank">
-<img src="https://img.shields.io/badge/Gmail-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
+<img src="https://img.shields.io/badge/Gmail-0D1F2D?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
 </a>
 
 <a href="https://wa.me/923124368343" target="_blank">
-<img src="https://img.shields.io/badge/WhatsApp-0F172A?style=for-the-badge&logo=whatsapp&logoColor=25D366"/>
+<img src="https://img.shields.io/badge/WhatsApp-0D1F2D?style=for-the-badge&logo=whatsapp&logoColor=25D366"/>
 </a>
 
 </div>
@@ -62,7 +61,7 @@
 
 ### 🚀 PROFESSIONAL SUMMARY
 
-💼 Senior Full Stack Developer & Team Lead with **6+ years** of experience building scalable web, mobile & AI-powered applications.
+💼 Senior Full Stack Engineer with **6+ years** of experience building scalable web, mobile & AI-powered applications.
 
 ⚡ Specialized in:
 
@@ -109,9 +108,9 @@
 | 💡 INFO | 🚀 DETAILS |
 |---|---|
 | 👨‍💻 Experience | 6+ Years |
-| 💼 Role | Senior Full Stack Developer |
+| 💼 Role | Senior Full Stack Engineer |
 | 🤖 Specialization | AI & SaaS Systems |
-| 🌍 Work Type | Remote & Team Lead |
+| 🌍 Work Type | Remote |
 | 🚀 Projects | 70+ Completed |
 | ⚡ APIs Built | 100+ |
 | 🧠 AI Solutions | 25+ |
@@ -129,7 +128,6 @@
 ✅ RESTful APIs  
 ✅ Cloud Deployment  
 ✅ Database Optimization  
-✅ Team Leadership  
 ✅ System Design  
 ✅ Automation Systems  
 
@@ -146,7 +144,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=34&pause=1000&color=00FF99&center=true&vCenter=true&width=900&lines=Professional+Skills+%26+Work+Percentage;Full+Stack+Development+Expert;AI+%26+Cloud+Solutions+Engineer" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=34&pause=1000&color=00FFD2&center=true&vCenter=true&width=900&lines=Professional+Skills+%26+Work+Percentage;Full+Stack+Engineering+Expert;AI+%26+Cloud+Solutions+Engineer" />
 
 <br/><br/>
 
@@ -157,13 +155,13 @@
 
 <img width="90" src="https://cdn-icons-png.flaticon.com/512/1006/1006363.png"/>
 
-<h3><font color="#00FF99">Full Stack Development</font></h3>
+<h3><font color="#00FFD2">Full Stack Development</font></h3>
 
-<img src="https://img.shields.io/badge/98%25-00FF99?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/98%25-00FFD2?style=for-the-badge&logo=github&logoColor=black"/>
 
 <br/><br/>
 
-<img src="https://progress-bar.dev/98/?scale=100&title=Progress&width=250&color=00ff99"/>
+<img src="https://progress-bar.dev/98/?scale=100&title=Progress&width=250&color=00ffd2"/>
 
 </td>
 
@@ -171,13 +169,13 @@
 
 <img width="90" src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png"/>
 
-<h3><font color="#00FF99">AI & Chatbots</font></h3>
+<h3><font color="#00FFD2">AI & Chatbots</font></h3>
 
-<img src="https://img.shields.io/badge/95%25-00FF99?style=for-the-badge&logo=openai&logoColor=black"/>
+<img src="https://img.shields.io/badge/95%25-00FFD2?style=for-the-badge&logo=openai&logoColor=black"/>
 
 <br/><br/>
 
-<img src="https://progress-bar.dev/95/?scale=100&title=Progress&width=250&color=00ff99"/>
+<img src="https://progress-bar.dev/95/?scale=100&title=Progress&width=250&color=00ffd2"/>
 
 </td>
 
@@ -185,13 +183,13 @@
 
 <img width="90" src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png"/>
 
-<h3><font color="#00FF99">SaaS Development</font></h3>
+<h3><font color="#00FFD2">SaaS Development</font></h3>
 
-<img src="https://img.shields.io/badge/92%25-00FF99?style=for-the-badge&logo=vercel&logoColor=black"/>
+<img src="https://img.shields.io/badge/92%25-00FFD2?style=for-the-badge&logo=vercel&logoColor=black"/>
 
 <br/><br/>
 
-<img src="https://progress-bar.dev/92/?scale=100&title=Progress&width=250&color=00ff99"/>
+<img src="https://progress-bar.dev/92/?scale=100&title=Progress&width=250&color=00ffd2"/>
 
 </td>
 
@@ -203,13 +201,13 @@
 
 <img width="90" src="https://cdn-icons-png.flaticon.com/512/2165/2165004.png"/>
 
-<h3><font color="#00FF99">API Development</font></h3>
+<h3><font color="#00FFD2">API Development</font></h3>
 
-<img src="https://img.shields.io/badge/97%25-00FF99?style=for-the-badge&logo=fastapi&logoColor=black"/>
+<img src="https://img.shields.io/badge/97%25-00FFD2?style=for-the-badge&logo=fastapi&logoColor=black"/>
 
 <br/><br/>
 
-<img src="https://progress-bar.dev/97/?scale=100&title=Progress&width=250&color=00ff99"/>
+<img src="https://progress-bar.dev/97/?scale=100&title=Progress&width=250&color=00ffd2"/>
 
 </td>
 
@@ -217,13 +215,13 @@
 
 <img width="90" src="https://cdn-icons-png.flaticon.com/512/4248/4248443.png"/>
 
-<h3><font color="#00FF99">Database Systems</font></h3>
+<h3><font color="#00FFD2">Database Systems</font></h3>
 
-<img src="https://img.shields.io/badge/93%25-00FF99?style=for-the-badge&logo=mongodb&logoColor=black"/>
+<img src="https://img.shields.io/badge/93%25-00FFD2?style=for-the-badge&logo=mongodb&logoColor=black"/>
 
 <br/><br/>
 
-<img src="https://progress-bar.dev/93/?scale=100&title=Progress&width=250&color=00ff99"/>
+<img src="https://progress-bar.dev/93/?scale=100&title=Progress&width=250&color=00ffd2"/>
 
 </td>
 
@@ -231,13 +229,13 @@
 
 <img width="90" src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png"/>
 
-<h3><font color="#00FF99">Team Leadership</font></h3>
+<h3><font color="#00FFD2">System Architecture</font></h3>
 
-<img src="https://img.shields.io/badge/98%25-00FF99?style=for-the-badge&logo=teamspeak&logoColor=black"/>
+<img src="https://img.shields.io/badge/96%25-00FFD2?style=for-the-badge&logo=teamspeak&logoColor=black"/>
 
 <br/><br/>
 
-<img src="https://progress-bar.dev/98/?scale=100&title=Progress&width=250&color=00ff99"/>
+<img src="https://progress-bar.dev/96/?scale=100&title=Progress&width=250&color=00ffd2"/>
 
 </td>
 
@@ -250,20 +248,20 @@
 
 <table align="center" width="100%" border="0" cellpadding="12" cellspacing="4">
 <tr>
-<td bgcolor="#111827" align="center" width="100"><font color="#a78bfa"><b>FRONTEND</b></font></td>
-<td bgcolor="#111827">&nbsp;<img src="https://skillicons.dev/icons?i=react" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=nextjs" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=js" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=ts" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=html" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=css" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=tailwind" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=bootstrap" height="36"/>&nbsp;</td>
+<td bgcolor="#0A3D2E" align="center" width="100"><font color="#00FFD2"><b>FRONTEND</b></font></td>
+<td bgcolor="#0D1F2D">&nbsp;<img src="https://skillicons.dev/icons?i=react" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=nextjs" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=js" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=ts" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=html" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=css" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=tailwind" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=bootstrap" height="36"/>&nbsp;</td>
 </tr>
 <tr>
-<td bgcolor="#111827" align="center"><font color="#a78bfa"><b>BACKEND</b></font></td>
-<td bgcolor="#111827">&nbsp;<img src="https://skillicons.dev/icons?i=nodejs" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=express" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=php" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=laravel" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=python" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=fastapi" height="36"/>&nbsp;</td>
+<td bgcolor="#0A3D2E" align="center"><font color="#00FFD2"><b>BACKEND</b></font></td>
+<td bgcolor="#0D1F2D">&nbsp;<img src="https://skillicons.dev/icons?i=nodejs" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=express" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=php" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=laravel" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=python" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=fastapi" height="36"/>&nbsp;</td>
 </tr>
 <tr>
-<td bgcolor="#111827" align="center"><font color="#a78bfa"><b>DATABASE</b></font></td>
-<td bgcolor="#111827">&nbsp;<img src="https://skillicons.dev/icons?i=mongodb" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=mysql" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=firebase" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=redis" height="36"/>&nbsp;</td>
+<td bgcolor="#0A3D2E" align="center"><font color="#00FFD2"><b>DATABASE</b></font></td>
+<td bgcolor="#0D1F2D">&nbsp;<img src="https://skillicons.dev/icons?i=mongodb" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=mysql" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=firebase" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=redis" height="36"/>&nbsp;</td>
 </tr>
 <tr>
-<td bgcolor="#111827" align="center"><font color="#a78bfa"><b>TOOLS & DEVOPS</b></font></td>
-<td bgcolor="#111827">&nbsp;<img src="https://skillicons.dev/icons?i=git" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=github" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=docker" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=linux" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=vscode" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=postman" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=figma" height="36"/>&nbsp;</td>
+<td bgcolor="#0A3D2E" align="center"><font color="#00FFD2"><b>TOOLS & DEVOPS</b></font></td>
+<td bgcolor="#0D1F2D">&nbsp;<img src="https://skillicons.dev/icons?i=git" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=github" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=docker" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=linux" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=vscode" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=postman" height="36"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=figma" height="36"/>&nbsp;</td>
 </tr>
 </table>
 
@@ -375,32 +373,32 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=340&section=footer&color=0:050816,20:111827,40:1E1B4B,60:312E81,80:7C3AED,100:00C2FF&text=Thanks%20For%20Visiting&fontColor=ffffff&fontSize=62&fontAlignY=55&desc=Senior%20Full%20Stack%20Developer%20%7C%20AI%20Engineer%20%7C%20Team%20Lead&descAlignY=75&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=340&section=footer&color=0:050816,20:0D1F2D,40:0A3D2E,60:0E6655,80:00C2A0,100:00FFD2&text=Thanks%20For%20Visiting&fontColor=ffffff&fontSize=62&fontAlignY=55&desc=Senior%20Full%20Stack%20Engineer%20%7C%20AI%20Engineer&descAlignY=75&animation=fadeIn"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&pause=1000&color=A855F7&center=true&vCenter=true&width=1000&lines=Let's+Build+Something+Amazing+Together+🚀;AI+Powered+Systems+%7C+Cloud+Solutions;Open+For+Remote+Projects+%26+Collaborations" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&pause=1000&color=00FFD2&center=true&vCenter=true&width=1000&lines=Let's+Build+Something+Amazing+Together+🚀;AI+Powered+Systems+%7C+Cloud+Solutions;Open+For+Remote+Projects+%26+Collaborations" />
 
 <br/><br/>
 
 <a href="http://khaliq.site/" target="_blank">
-<img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=google-chrome&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Portfolio-0A3D2E?style=for-the-badge&logo=google-chrome&logoColor=00FFD2"/>
 </a>
 
 <a href="https://github.com/MuhammadKhaliq12" target="_blank">
-<img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=ffffff"/>
+<img src="https://img.shields.io/badge/GitHub-0A3D2E?style=for-the-badge&logo=github&logoColor=ffffff"/>
 </a>
 
 <a href="https://www.linkedin.com/in/khaliq-senior-developer/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A3D2E?style=for-the-badge&logo=linkedin&logoColor=00C2A0"/>
 </a>
 
 <a href="mailto:khaliqdev304@gmail.com" target="_blank">
-<img src="https://img.shields.io/badge/Gmail-111827?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
+<img src="https://img.shields.io/badge/Gmail-0A3D2E?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
 </a>
 
 <a href="https://wa.me/923124368343" target="_blank">
-<img src="https://img.shields.io/badge/WhatsApp-111827?style=for-the-badge&logo=whatsapp&logoColor=25D366"/>
+<img src="https://img.shields.io/badge/WhatsApp-0A3D2E?style=for-the-badge&logo=whatsapp&logoColor=25D366"/>
 </a>
 
 <br/><br/>
