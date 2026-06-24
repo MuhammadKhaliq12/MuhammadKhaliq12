@@ -2,15 +2,15 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=340&color=0:050816,20:0D1F2D,40:0A3D2E,60:0E6655,80:00C2A0,100:00FFD2&text=Muhammad%20Khaliq&fontColor=ffffff&fontSize=72&fontAlignY=35&desc=Senior%20Full%20Stack%20Engineer%20%7C%20AI%20Engineer&descAlignY=58&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=340&color=0:050816,20:0D1F2D,40:0A3D2E,60:0E6655,80:00C2A0,100:00FFD2&text=Muhammad%20Khaliq&fontColor=ffffff&fontSize=72&fontAlignY=35&desc=Full%20Stack%20Engineer%20%7C%20AI%20Engineer&descAlignY=58&animation=fadeIn"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&pause=1000&color=00FFD2&center=true&vCenter=true&width=1200&lines=Hi+👋,+I'm+Muhammad+Khaliq;Senior+Full+Stack+Engineer;Python+Developer+%7C+AI+Engineer;MERN+%2B+MEAN+%2B+LAMP+Specialist;LLM+%2B+RAG+%2B+Chatbot+Developer;AWS+%2B+Docker+%2B+Kubernetes;Building+Scalable+AI+Powered+Systems" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&pause=1000&color=00FFD2&center=true&vCenter=true&width=1200&lines=Hi+👋,+I'm+Muhammad+Khaliq;Full+Stack+Engineer;Python+Developer+%7C+AI+Engineer;MERN+%2B+MEAN+%2B+LAMP+Specialist;LLM+%2B+RAG+%2B+Chatbot+Developer;AWS+%2B+Docker+%2B+Kubernetes;Building+Scalable+AI+Powered+Systems" />
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Senior%20Full%20Stack%20Engineer-0A3D2E?style=for-the-badge&logo=github&logoColor=00FFD2"/>
+<img src="https://img.shields.io/badge/Full%20Stack%20Engineer-0A3D2E?style=for-the-badge&logo=github&logoColor=00FFD2"/>
 <img src="https://img.shields.io/badge/AI%20Engineer-0A3D2E?style=for-the-badge&logo=openai&logoColor=00FFD2"/>
 
 <br/><br/>
@@ -61,7 +61,7 @@
 
 ### 🚀 PROFESSIONAL SUMMARY
 
-💼 Senior Full Stack Engineer with **6+ years** of experience building scalable web, mobile & AI-powered applications.
+💼 Full Stack Engineer with **1+ years** of experience building scalable web, mobile & AI-powered applications.
 
 ⚡ Specialized in:
 
@@ -107,13 +107,13 @@
 
 | 💡 INFO | 🚀 DETAILS |
 |---|---|
-| 👨‍💻 Experience | 6+ Years |
-| 💼 Role | Senior Full Stack Engineer |
+| 👨‍💻 Experience | 1+ Years |
+| 💼 Role | Full Stack Engineer |
 | 🤖 Specialization | AI & SaaS Systems |
 | 🌍 Work Type | Remote |
-| 🚀 Projects | 70+ Completed |
-| ⚡ APIs Built | 100+ |
-| 🧠 AI Solutions | 25+ |
+| 🚀 Projects | 15+ Completed |
+| ⚡ APIs Built | 30+ |
+| 🧠 AI Solutions | 5+ |
 | ☁️ Cloud Deployments | AWS / Docker / K8s |
 | 🔥 Focus | Scalable AI Platforms |
 
@@ -157,11 +157,11 @@
 
 <h3><font color="#00FFD2">Full Stack Development</font></h3>
 
-<img src="https://img.shields.io/badge/98%25-00FFD2?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/80%25-00FFD2?style=for-the-badge&logo=github&logoColor=black"/>
 
 <br/><br/>
 
-<img src="https://progress-bar.dev/98/?scale=100&title=Progress&width=250&color=00ffd2"/>
+<img src="https://progress-bar.dev/80/?scale=100&title=Progress&width=250&color=00ffd2"/>
 
 </td>
 
@@ -171,11 +171,11 @@
 
 <h3><font color="#00FFD2">AI & Chatbots</font></h3>
 
-<img src="https://img.shields.io/badge/95%25-00FFD2?style=for-the-badge&logo=openai&logoColor=black"/>
+<img src="https://img.shields.io/badge/75%25-00FFD2?style=for-the-badge&logo=openai&logoColor=black"/>
 
 <br/><br/>
 
-<img src="https://progress-bar.dev/95/?scale=100&title=Progress&width=250&color=00ffd2"/>
+<img src="https://progress-bar.dev/75/?scale=100&title=Progress&width=250&color=00ffd2"/>
 
 </td>
 
@@ -185,11 +185,11 @@
 
 <h3><font color="#00FFD2">SaaS Development</font></h3>
 
-<img src="https://img.shields.io/badge/92%25-00FFD2?style=for-the-badge&logo=vercel&logoColor=black"/>
+<img src="https://img.shields.io/badge/70%25-00FFD2?style=for-the-badge&logo=vercel&logoColor=black"/>
 
 <br/><br/>
 
-<img src="https://progress-bar.dev/92/?scale=100&title=Progress&width=250&color=00ffd2"/>
+<img src="https://progress-bar.dev/70/?scale=100&title=Progress&width=250&color=00ffd2"/>
 
 </td>
 
@@ -203,11 +203,11 @@
 
 <h3><font color="#00FFD2">API Development</font></h3>
 
-<img src="https://img.shields.io/badge/97%25-00FFD2?style=for-the-badge&logo=fastapi&logoColor=black"/>
+<img src="https://img.shields.io/badge/78%25-00FFD2?style=for-the-badge&logo=fastapi&logoColor=black"/>
 
 <br/><br/>
 
-<img src="https://progress-bar.dev/97/?scale=100&title=Progress&width=250&color=00ffd2"/>
+<img src="https://progress-bar.dev/78/?scale=100&title=Progress&width=250&color=00ffd2"/>
 
 </td>
 
@@ -217,11 +217,11 @@
 
 <h3><font color="#00FFD2">Database Systems</font></h3>
 
-<img src="https://img.shields.io/badge/93%25-00FFD2?style=for-the-badge&logo=mongodb&logoColor=black"/>
+<img src="https://img.shields.io/badge/72%25-00FFD2?style=for-the-badge&logo=mongodb&logoColor=black"/>
 
 <br/><br/>
 
-<img src="https://progress-bar.dev/93/?scale=100&title=Progress&width=250&color=00ffd2"/>
+<img src="https://progress-bar.dev/72/?scale=100&title=Progress&width=250&color=00ffd2"/>
 
 </td>
 
@@ -231,11 +231,11 @@
 
 <h3><font color="#00FFD2">System Architecture</font></h3>
 
-<img src="https://img.shields.io/badge/96%25-00FFD2?style=for-the-badge&logo=teamspeak&logoColor=black"/>
+<img src="https://img.shields.io/badge/70%25-00FFD2?style=for-the-badge&logo=teamspeak&logoColor=black"/>
 
 <br/><br/>
 
-<img src="https://progress-bar.dev/96/?scale=100&title=Progress&width=250&color=00ffd2"/>
+<img src="https://progress-bar.dev/70/?scale=100&title=Progress&width=250&color=00ffd2"/>
 
 </td>
 
@@ -284,12 +284,12 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,django,fastapi,flask,php,laravel,symfony&perline=10"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,django,fastapi,flask,php,laravel&perline=10"/>
 </div>
 
 | Backend | Technologies |
 |---|---|
-| Node.js &nbsp;&nbsp;•&nbsp;&nbsp; Python &nbsp;&nbsp;•&nbsp;&nbsp; PHP &nbsp;&nbsp;•&nbsp;&nbsp; APIs &nbsp;&nbsp;•&nbsp;&nbsp; Systems | Express.js, NestJS &nbsp;&nbsp;•&nbsp;&nbsp; Django, FastAPI, Flask &nbsp;&nbsp;•&nbsp;&nbsp; Laravel, Symfony &nbsp;&nbsp;•&nbsp;&nbsp; RESTful APIs, GraphQL &nbsp;&nbsp;•&nbsp;&nbsp; Real-time Systems |
+| Node.js &nbsp;&nbsp;•&nbsp;&nbsp; Python &nbsp;&nbsp;•&nbsp;&nbsp; PHP &nbsp;&nbsp;•&nbsp;&nbsp; APIs &nbsp;&nbsp;•&nbsp;&nbsp; Systems | Express.js, NestJS &nbsp;&nbsp;•&nbsp;&nbsp; Django, FastAPI, Flask &nbsp;&nbsp;•&nbsp;&nbsp; Laravel &nbsp;&nbsp;•&nbsp;&nbsp; RESTful APIs, GraphQL &nbsp;&nbsp;•&nbsp;&nbsp; Real-time Systems |
 
 ---
 
@@ -373,7 +373,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=340&section=footer&color=0:050816,20:0D1F2D,40:0A3D2E,60:0E6655,80:00C2A0,100:00FFD2&text=Thanks%20For%20Visiting&fontColor=ffffff&fontSize=62&fontAlignY=55&desc=Senior%20Full%20Stack%20Engineer%20%7C%20AI%20Engineer&descAlignY=75&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=340&section=footer&color=0:050816,20:0D1F2D,40:0A3D2E,60:0E6655,80:00C2A0,100:00FFD2&text=Thanks%20For%20Visiting&fontColor=ffffff&fontSize=62&fontAlignY=55&desc=Full%20Stack%20Engineer%20%7C%20AI%20Engineer&descAlignY=75&animation=fadeIn"/>
 
 <br/>
 
